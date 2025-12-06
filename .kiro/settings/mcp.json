@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "livekit-docs": {
+      "url": "https://docs.livekit.io/mcp",
+      "autoApprove": [
+        "docs_search",
+        "docs_search",
+        "docs_search",
+        "get_pages"
+      ]
+    },
+    "supabase": {
+      "url": "https://mcp.supabase.com/mcp"
+    }
+  }
+}
